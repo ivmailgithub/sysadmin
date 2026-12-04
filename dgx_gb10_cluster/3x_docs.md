@@ -10,3 +10,12 @@ setup 2x nodes w/ gemini copilot a few months ago ... now after pulling my tooth
   cables to make the daisy chain and i made the center node the master w/ the 2 nics and the workers at the end and no i didn't read the nohubrouterreadem on miaai-lab either   
 
   I think the word dev in devops is to pretend the buggy mess is part of the overall agile plan (billable at $100/hr)... what is different is gemini4 found the bugs fixed the bugs read the logs i didn't read and would never read really, restarted (deleted the buggy netplan created by nvidia-sync cluster setup) and tested updated firmware and tested and i was sound asleep...
+
+
+
+20261203
+alex z: https://www.youtube.com/watch?v=_2dOE4RiuWg
+chris owen: https://github.com/christopherowen/spark-ds41f
+and i can't find the miaai-labs repo for 3x and there are now a bunch of 2x node ds41_1017 builds too which i haven't looked at either since i assumed the quant was already optimized at 350g model 100g engram lookup table with gemini4argon doing the nccl patch only ... i didn't even see the chris owen repo.  So far running fine as i admire my pulled tooth...doing a 4th node is going to wait for the ramapocolisp to blow up with jensen..
+
+
